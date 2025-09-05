@@ -1,9 +1,14 @@
 # Journal Entry #01
 
 ## What I've Learned From Watching Recent Development In Game & Simulation Development
-_(I don't think its recent so idk if it counts for this, but...)  _
+_I don't think its recent so idk if it counts for this, but..._  
+  
 I watched a video on Look Up Textures (LUT).  
-How it works is you have your sprite texture in your game, but instead of using the color of each pixel normally, you use that color to get a new color from an LUT. The rgb value of each pixel represents a position in the LUT. You look in the LUT at the coordinates given by the rgb value and use the color of the pixel at that spot in the LUT as the new color the pixel in your sprite. All of this happens in the fragment shader of a shader that you put on the sprite or parent object. I imagine that if you have finer gradients or are using 3D, you would want use the LUT in the vertex shader instead of creating an LUT for hundreds or thousands of colors.
+How it works is you have your sprite texture in your game, but instead of using the color of each pixel normally, you use that color to get a new color from an LUT.  
+  
+The rgb value at each pixel of the sprite texture represents a position in the LUT. You look in the LUT at the coordinates derived from the rgb value and use the color at that spot in the LUT as the new color the pixel in your sprite. All of this happens in the fragment shader of a shader that you put on the sprite or parent object.  
+  
+I imagine that if you have finer gradients or are using 3D, you would want use the LUT in the vertex shader instead of creating an LUT for hundreds or thousands of colors.
 
 ## What I've Learned On Unity
 - Familiarizing my self with the editor interface

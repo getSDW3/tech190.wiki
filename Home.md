@@ -1,14 +1,23 @@
 # Journal Entry #01
 
-## 9/04/25
-- Added the bird (its just a random color palette right now)
-- The bird goes up when pacebar is pressed and falls down with gravity
-- Added a flapForce variable to modify how high the bird goes when in the editor
+## What I've Learned From Watching Recent Development In Game & Simulation Development
+_(I don't think its recent so idk if it counts for this, but...)  _
+I watched a video on Look Up Textures (LUT).  
+How it works is you have your sprite texture in your game, but instead of using the color of each pixel normally, you use that color to get a new color from an LUT. The rgb value of each pixel represents a position in the LUT. You look in the LUT at the coordinates given by the rgb value and use the color of the pixel at that spot in the LUT as the new color the pixel in your sprite. All of this happens in the fragment shader of a shader that you put on the sprite or parent object. I imagine that if you have finer gradients or are using 3D, you would want use the LUT in the vertex shader instead of creating an LUT for hundreds or thousands of colors.
 
-## 9/05/25
-- Made a quick sprite for the bird  
-- Created the pipe object which moves left across the screen
-- Added the pipe spawner which spawns pipes at a set interval
-- Made the pipe instances get destroyed after leaving the screen
-- Added the UI element to display the score and the logic manager to increase the score by the amount passed through
-- Added a middle section to the pipe prefab which tells the logic manager to increase the score when the bird passes through
+## What I've Learned On Unity
+- Familiarizing my self with the editor interface
+- Importing assets
+- Creating game objects
+- Adding components to game objects
+- Referencing game objects inside of scripts
+- Adding both public (to be changed in editor) and private variables to scripts
+- Moving objects with rigidbody
+- Checking for inputs in a script
+- Moving objects without rigidbody
+- Creating prefabs out of game objects
+- Instantiating prefabs and destroying the instances later
+- Using UI elements such as text
+
+## Issues I've Encountered and How I've Addressed Them
+- Nothing yet

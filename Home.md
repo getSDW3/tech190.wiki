@@ -1,7 +1,7 @@
 # Journal Entry #01
 
 ## What I've Learned From Watching Recent Development In Game & Simulation Development
-_I don't think its recent so idk if it counts for this, but..._  
+_I don't think its recent so I don't know if it counts for this, but..._  
   
 I watched a video on Look Up Textures (LUT).  
 How it works is you have your sprite texture in your game, but instead of using the color of each pixel normally, you use that color to get a new color from an LUT.  

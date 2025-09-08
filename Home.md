@@ -23,6 +23,9 @@ I imagine that if you have finer gradients or are using 3D, you would want use t
 - Creating prefabs out of game objects
 - Instantiating prefabs and destroying the instances later
 - Using UI elements such as text
+- Basics of scene management
+- Using basic particle effects
+- Using the animation tools
 
 ## Issues I've Encountered and How I've Addressed Them
 - Nothing yet

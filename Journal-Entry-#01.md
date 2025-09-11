@@ -1,3 +1,5 @@
+By: Samuel Waters
+
 Note: I sectioned this journal entry as described in the syllabus, but I'm not entirely sure what the 1st section was supposed to be. So for now I've treated it as being what I learned about game development outside of doing it in Unity
 
 ## What I've Learned From Watching Recent Development In Game & Simulation Development

@@ -13,7 +13,7 @@ The rgb value at each pixel of the sprite texture represents a position in the L
 I imagine that if you have finer gradients or are using 3D, you would want use the LUT in the vertex shader instead of creating an LUT for hundreds or thousands of colors.
 
 ## What I've Learned On Unity
-I've been working on the Flappy Bird project, so far I've done everything in the tutorial video except for saving the high score. I've listed the unity concepts that I covered through completing the tutorial below:
+I've been working on the Flappy Bird project, so far I've done everything in the tutorial video except for saving the high score. I've listed the Unity concepts that I learned through the tutorial below:
 
 - Familiarizing my self with the editor interface
 - Importing assets
@@ -33,4 +33,4 @@ I've been working on the Flappy Bird project, so far I've done everything in the
 
 ## Issues I've Encountered and How I've Addressed Them
 - I had trouble trying to use images as particles in Unity, so I looked at a tutorial on YouTube which helped me get it working
-- I also had some problems using the animation system in Unity, I tried looking up the problems I was having and found some helpful forum posts from people facing similar problems.
+- I also had some problems using the animation system in Unity since there are like 3 different windows I need to do stuff in. I tried looking up the problems I was having and found some helpful answers from Unity community discussions posts of people facing similar problems.

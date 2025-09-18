@@ -16,6 +16,8 @@ Without this system you would need to draw 256 (2^8) tiles since there would be 
 - Completed the finishing touches on the Flappy Bird project, and recorded the video. (its 17 minutes, I need to shorten it)  
 - Started with the next project   
 - How to set up a Unity project with Git and Git LFS   
+- Working with tilemaps
+- Creating a basic grid-based movement system
 
 ## Issues I've Encountered and How I've Addressed Them
 - I found that the particle system did not work properly in the build even though it did in the editor. So I had to change some stuff so that it worked in the build. Learned I will have to debug both the build version and the editor version.   

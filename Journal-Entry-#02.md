@@ -13,9 +13,9 @@ Without this system you would need to draw 256 (2^8) tiles since there would be 
 
 ## What I've Learned On Unity
 
-Completed the finishing touches on the Flappy Bird project, and recorded the video. (as of now its 17 minutes, I need to shorten it)
-Started with the next project
-How to set up a Unity project with Git and Git LFS
+- Completed the finishing touches on the Flappy Bird project, and recorded the video. (its 17 minutes, I need to shorten it)  
+- Started with the next project   
+- How to set up a Unity project with Git and Git LFS   
 
 ## Issues I've Encountered and How I've Addressed Them
 Learned that everything working when in the Unity editor does not guarantee that it works in the build.  

@@ -18,6 +18,5 @@ Without this system you would need to draw 256 (2^8) tiles since there would be 
 - How to set up a Unity project with Git and Git LFS   
 
 ## Issues I've Encountered and How I've Addressed Them
-Learned that everything working when in the Unity editor does not guarantee that it works in the build.  
-Need to debug both the build version and the editor version of things.
-Had some issues setting up my Unity project with Git. I looked at some web posts and eventually found a video that helped.
+- I found that the particle system did not work properly in the build even though it did in the editor. So I had to change some stuff so that it worked in the build. Learned I will have to debug both the build version and the editor version.   
+- Had some issues setting up my Unity project with Git. I looked at some web posts and eventually found a video that helped.  

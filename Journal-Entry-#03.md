@@ -14,4 +14,4 @@ I didn't really see any game/simulation development news/content this week. I wa
 
 ## Issues I've Encountered and How I've Addressed Them
 - I ran into the issue of the player being able to pickup almost anything, which I solved by using the LayerMasks I mentioned above.
-- Making the Flappy Bird video shorter was difficult, I split it into sections that I could combine and wrote rough scripts for each section so that I didn't lose focus or drag on (as muuh).
+- Making the Flappy Bird video shorter was difficult, I split it into sections that I could combine and wrote rough scripts for each section so that I didn't lose focus or drag on (as much)

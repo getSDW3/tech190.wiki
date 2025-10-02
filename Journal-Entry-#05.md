@@ -4,7 +4,9 @@ By: Samuel Waters
 
 
 # What I've Learned On Unity
-Getting the Laser to actually work
+- Getting the Laser to fire
+
+- Redoing the tile map with tiles that make it easier to tell what's going on
 
 # Issues I've Encountered and How I've Addressed Them
 

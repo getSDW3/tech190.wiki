@@ -5,6 +5,8 @@ By: Samuel Waters
 
 # What I've Learned On Unity
 - Getting the Laser to fire
+- Using Raycasts
+- Using LineRenderer
 
 - Redoing the tile map with tiles that make it easier to tell what's going on
 

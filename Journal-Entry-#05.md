@@ -2,6 +2,7 @@ By: Samuel Waters
 
 # What I've Learned From Watching Recent Development In Game & Simulation Development
 
+Nothing this week
 
 # What I've Learned On Unity
 - Getting the Laser to fire

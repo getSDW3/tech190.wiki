@@ -1,7 +1,7 @@
 By: Samuel Waters   
    
 # What I've Learned From Watching Recent Development In Game & Simulation Development   
-Nothing so far.   
+Just reading the textbook. I kind of skimmed over the combat-focused sections for now, since my game doesn't really have that, but will go back later.  
 
 # What I've Learned On Unity   
 Implemented Mirrors that reflect lasers.   

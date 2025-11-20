@@ -10,6 +10,8 @@ Added parent class for all puzzle objects to allow for locking them in place
     
 Changed the grab script to check for a isLocked boolean in the new parent class   
    
+Created some more of the tutorial levels   
+   
 # Issues I've Encountered and How I've Addressed Them   
 Ran into some issues trying to get the power wires to work properly. Created a subclass of TileBase called WireTile which holds 2 sprites (on/off states) and a bool for the power state. I had to manually drag the sprites into each tile in the editor.   
    

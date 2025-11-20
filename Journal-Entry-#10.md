@@ -3,6 +3,8 @@ By: Samuel Waters
 # What I've Learned From Watching Recent Development In Game & Simulation Development   
 Just reading the textbook.   
    
+Watched a few videos on puzzle design. One video suggested leading players into trying a false solution for the puzzle and then breaking that expectation of success when they try to execute on it.  
+   
 # What I've Learned On Unity   
 Finished implementing the power wires   
    

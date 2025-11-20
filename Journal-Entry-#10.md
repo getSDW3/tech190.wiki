@@ -5,7 +5,9 @@ Just reading the textbook.
    
 # What I've Learned On Unity   
 Finished implementing the power wires   
+   
 Added parent class for all puzzle objects to allow for locking them in place   
+    
 Changed the grab script to check for a isLocked boolean in the new parent class   
    
 # Issues I've Encountered and How I've Addressed Them   

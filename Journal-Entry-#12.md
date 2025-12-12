@@ -3,7 +3,7 @@ By: Samuel Waters
 # What I've Learned From Watching Recent Development In Game & Simulation Development  
 I learned about the singleton pattern, which is basically a design pattern where a given class only ever has 1 instance and can be accessed globally. The tutorial I followed for adding sound effects used this pattern.  
   
-I also learned about coroutines, which are functions that can yield their execution and resume executing later. I want to learn more about them in depth, since it seems like they might have been a better way to implement tile-based player movement compared to what I did. I used a coroutine for the player death animation so that different parts of the animation would play one after the other and so that the game over screen would appear a little bit after the animation finished.
+I also learned about coroutines, which are functions that can yield their execution and resume executing later, which lets you do things asynchronously. I want to learn more about them in depth, since it seems like they might have been a better way to implement tile-based player movement compared to what I did. I used a coroutine for the player death animation so that different parts of the animation would play one after the other and so that the game over screen would appear a little bit after the animation finished.
   
 # What I've Learned On Unity  
 Added sound effects  
